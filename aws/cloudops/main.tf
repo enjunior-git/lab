@@ -1,0 +1,3 @@
+module "fundamentals" {
+  source = "./fundamentals"
+}

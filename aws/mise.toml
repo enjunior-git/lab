@@ -8,7 +8,7 @@ AWS_ACCESS_KEY_ID = "test"
 AWS_SECRET_ACCESS_KEY = "test"
 
 [tasks.up]
-run = "docker compose up -d && echo 'Floci UI: http://192.168.15.65:4500/console/aws'"
+run = "docker compose up -d && echo 'Floci running at http://192.168.15.65:4566'"
 
 [tasks.down]
 run = "docker compose down"
