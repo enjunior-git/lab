@@ -6,5 +6,6 @@ services:
     environment:
       FLOCI_SERVICES_UI_ENABLED: "true"
     volumes:
-      - ./data:/app/data
+      # Allow to apply tf configs on a fresh floci instance for ease of testing
+      # - ./data:/app/data
       - /var/run/docker.sock:/var/run/docker.sock
