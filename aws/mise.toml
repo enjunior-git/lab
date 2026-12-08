@@ -1,0 +1,35 @@
+[tools]
+terraform = "latest"
+aws-cli = "latest"
+
+[env]
+AWS_DEFAULT_REGION = "us-east-1"
+AWS_ACCESS_KEY_ID = "test"
+AWS_SECRET_ACCESS_KEY = "test"
+
+[tasks.up]
+run = "docker compose up -d && echo 'Floci UI: http://192.168.15.65:4500/console/aws'"
+
+[tasks.down]
+run = "docker compose down"
+
+[tasks.logs]
+run = "docker compose logs -f floci"
+
+[tasks.tf-init]
+run = "terraform init"
+
+[tasks.validate]
+run = "terraform fmt -check && terraform validate"
+
+[tasks.plan]
+run = "terraform plan"
+
+[tasks.apply]
+run = "terraform apply"
+
+[tasks.destroy]
+run = "terraform destroy"
+
+[tasks.status]
+run = "aws --endpoint-url http://localhost:4566 s3api list-buckets"
